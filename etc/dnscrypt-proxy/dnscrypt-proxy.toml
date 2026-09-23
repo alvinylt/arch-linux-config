@@ -12,7 +12,7 @@ listen_addresses = ['127.0.0.1:53', '[::1]:53']
 ipv4_servers = true
 
 # Use servers reachable over IPv6
-ipv6_servers = false
+ipv6_servers = true
 
 # Use servers implementing the DNS-over-HTTPS protocol
 doh_servers = true

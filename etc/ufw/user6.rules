@@ -17,32 +17,35 @@
 :ufw6-user-limit-accept - [0:0]
 ### RULES ###
 
-### tuple ### allow tcp 22 ::/0 any ::/0 out
+### tuple ### allow tcp 22 ::/0 any ::/0 out comment=535348
 -A ufw6-user-output -p tcp --dport 22 -j ACCEPT
 
-### tuple ### allow any 80 ::/0 any ::/0 out
+### tuple ### allow any 80 ::/0 any ::/0 out comment=48545450
 -A ufw6-user-output -p tcp --dport 80 -j ACCEPT
 -A ufw6-user-output -p udp --dport 80 -j ACCEPT
 
-### tuple ### allow udp 123 ::/0 any ::/0 out
+### tuple ### allow udp 123 ::/0 any ::/0 out comment=4e5450
 -A ufw6-user-output -p udp --dport 123 -j ACCEPT
 
-### tuple ### allow any 443 ::/0 any ::/0 out
+### tuple ### allow any 443 ::/0 any ::/0 out comment=4854545053
 -A ufw6-user-output -p tcp --dport 443 -j ACCEPT
 -A ufw6-user-output -p udp --dport 443 -j ACCEPT
 
-### tuple ### allow tcp 4460 ::/0 any ::/0 out
+### tuple ### allow tcp 4460 ::/0 any ::/0 out comment=4e5453
 -A ufw6-user-output -p tcp --dport 4460 -j ACCEPT
 
-### tuple ### deny any 53 ::/0 any ::/0 out
--A ufw6-user-output -p tcp --dport 53 -j DROP
--A ufw6-user-output -p udp --dport 53 -j DROP
-
-### tuple ### allow tcp 8080 ::/0 any ::/0 out
+### tuple ### allow tcp 8080 ::/0 any ::/0 out comment=485454502d616c74
 -A ufw6-user-output -p tcp --dport 8080 -j ACCEPT
 
-### tuple ### allow tcp 513 ::/0 any ::/0 out
--A ufw6-user-output -p tcp --dport 513 -j ACCEPT
+### tuple ### allow tcp 587 ::/0 any ::/0 out comment=534d5450
+-A ufw6-user-output -p tcp --dport 587 -j ACCEPT
+
+### tuple ### allow tcp 993 ::/0 any ::/0 out comment=494d4150
+-A ufw6-user-output -p tcp --dport 993 -j ACCEPT
+
+### tuple ### deny any 53 ::/0 any ::/0 out comment=444e53
+-A ufw6-user-output -p tcp --dport 53 -j DROP
+-A ufw6-user-output -p udp --dport 53 -j DROP
 
 ### END RULES ###
 
