@@ -1,0 +1,114 @@
+{
+    "workbench.startupEditor": "none",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    // Maximum 80 characters per line
+    "editor.rulers": [
+        80,
+        100,
+        120
+    ],
+    "explorer.confirmDragAndDrop": false,
+    // Prolog files
+    "files.associations": {
+        "*.pl": "prolog"
+    },
+    // Default indentation size per language
+    "[c]": {
+        "editor.tabSize": 8,
+        "editor.indentSize": 2,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": false
+    },
+    "[h]": {
+        "editor.tabSize": 8,
+        "editor.indentSize": 2,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": false
+    },
+    "[v]": {
+        "editor.tabSize": 2,
+        "editor.indentSize": 2,
+        "editor.insertSpaces": true
+    },
+    "[latex]": {
+        "editor.tabSize": 2,
+        "editor.indentSize": 2,
+        "editor.insertSpaces": true,
+        "editor.wordWrap": "on"
+    },
+    "update.showReleaseNotes": false,
+    "chat.disableAIFeatures": true,
+    "terminal.integrated.initialHint": false,
+    // Rocq configurations
+    "vsrocq.path": "/home/alvin/.opam/rocq-iris/bin/vsrocqtop",
+    "vsrocq.proof.mode": 1,
+    "files.exclude": {
+        "**/*.ref": true,
+        "**/*.aux": true,
+        "**/*.vo": true,
+        "**/*.vos": true,
+        "**/*.vok": true,
+        "**/*.glob": true,
+        "**/main.bbl": true,
+        "**/main.blg": true,
+        "**/main.fdb_latexmk": true,
+        "**/main.fls": true,
+        "**/main.out": true,
+        "**/main.synctex.gz": true,
+        "**/main.log": true,
+        "**/main.nav": true,
+        "**/main.snm": true,
+        "**/main.toc": true,
+        "**/main.vrb": true,
+    },
+    // Lean configurations
+    "lean4.alwaysAskBeforeInstallingLeanVersions": false,
+    "latex-input.mappings": [
+        "default-mappings.json"
+    ],
+    "editor.unicodeHighlight.allowedCharacters": {
+        "∨": true
+    },
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "workbench.preferredDarkColorTheme": "Dark Modern",
+    "workbench.colorTheme": "Dark Modern",
+    "lean4.input.customTranslations": {
+        "sep": "∗",
+        "wand": "-∗",
+        "pure": "⌜⌝",
+        "bientails": "⊣⊢",
+        "emb": "⎡⎤",
+        "auth": "●", 
+        "frag": "◯",
+        "incl": "≼", 
+        "valid": "✓",
+        "later": "▷",
+        "except0": "◇",
+        "plainly": "■",
+        "intuit": "□",
+        "credit": "£"
+    },
+    "network.meteredConnection": "off",
+    // LaTeX Workshop configurations
+    "latex-workshop.latex.tools": [
+    {
+        "name": "lualatex",
+        "command": "latexmk",
+        "args": [
+            "-synctex=1",
+            "-interaction=nonstopmode",
+            "-file-line-error",
+            "-lualatex",
+            "%DOC%"
+        ]
+    }
+    ],
+    "latex-workshop.latex.recipes": [
+    {
+        "name": "lualatex",
+        "tools": ["lualatex"]
+    }
+    ],
+    "latex-workshop.latex.recipe.default": "lualatex",
+    "latex-workshop.latex.build.enableMagicComments": true
+}

@@ -4,6 +4,7 @@
 7zip
 alsa-utils
 amd-ucode
+appmenu-gtk-module
 ark
 base
 base-devel
@@ -16,6 +17,8 @@ breeze-gtk
 btrfs-progs
 chromium
 chrony
+clang
+cups
 discord
 dnscrypt-proxy
 dolphin
@@ -26,6 +29,7 @@ fcitx5-configtool
 fcitx5-rime
 filelight
 firefox-i18n-en-gb
+gdb
 git
 gparted
 grub
@@ -48,10 +52,17 @@ nano
 neofetch
 networkmanager
 noto-fonts-cjk
+noto-fonts-extra
 ntfs-3g
 numlockx
 okular
+opam
+openbsd-netcat
 openssh
+otf-latin-modern
+otf-latinmodern-math
+pacman-contrib
+papercut-client-bin
 pdftk
 pipewire-pulse
 plasma-browser-integration
@@ -61,6 +72,7 @@ plasma-nm
 plasma-pa
 plasma-systemmonitor
 pulseaudio-qt
+python-pip
 qalculate-qt
 rime-cantonese
 rsync
@@ -68,24 +80,53 @@ sddm-kcm
 signal-desktop
 spectacle
 sudo
+swi-prolog
 telegram-desktop
+texlive-basic
+texlive-bibtexextra
+texlive-binextra
+texlive-context
+texlive-fontsextra
+texlive-fontsrecommended
+texlive-fontutils
+texlive-formatsextra
+texlive-games
+texlive-humanities
+texlive-latex
+texlive-latexextra
+texlive-latexrecommended
+texlive-luatex
+texlive-mathscience
+texlive-metapost
+texlive-music
+texlive-pictures
+texlive-plaingeneric
+texlive-pstricks
+texlive-publishers
+texlive-xetex
+thunderbird
 traceroute
+ttf-jetbrains-mono
 ttf-ms-fonts
 ufw
+universal-android-debloater-bin
 unzip
 vim
 visual-studio-code-bin
 vlc
+vlc-plugin-ffmpeg
 wireless_tools
 yay
 zoom
 
-## List of all AUR packages installed with pacman and yay
+## List of all AUR packages installed with pacman
 ## pacman -Qmq
 
 ideapad-cm
 neofetch
+papercut-client-bin
 ttf-ms-fonts
+universal-android-debloater-bin
 visual-studio-code-bin
 yay
 zoom

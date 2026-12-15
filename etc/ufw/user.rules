@@ -47,6 +47,12 @@
 -A ufw-user-output -p tcp --dport 53 -j DROP
 -A ufw-user-output -p udp --dport 53 -j DROP
 
+### tuple ### allow tcp 9191 0.0.0.0/0 any 0.0.0.0/0 out comment=447275636b6572
+-A ufw-user-output -p tcp --dport 9191 -j ACCEPT
+
+### tuple ### allow tcp 515 0.0.0.0/0 any 0.0.0.0/0 out comment=4c5044
+-A ufw-user-output -p tcp --dport 515 -j ACCEPT
+
 ### END RULES ###
 
 ### LOGGING ###
